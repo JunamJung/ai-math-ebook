@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>인공지능 수학</title>
+<meta name="claude:search" content="2022 개정 교육과정 고등학교 인공지능 수학을 움직이는 그림으로 읽는 전자책. 위쪽 탭에서 단원을 고르고, 차례에서 쪽을 골라 읽는다. 값을 바꾸면 그림과 식이 함께 움직이고 낱말 풀이, 예제, 단원별 평가문항 세 개와 단계별 풀이가 있다. 디지털 교과서, 인터랙티브 수학 교재.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="인공지능이 글과 사진과 숫자를 다루는 원리를 움직이는 그림으로 읽는 고등학교 인공지능 수학 전자책">
+<meta property="og:title" content="인공지능 수학 전자책"><meta property="og:description" content="2022 개정 교육과정 인공지능 수학을 움직이는 그림으로 읽어 보세요."><meta property="og:type" content="book">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b50e0'/%3E%3Cpath d='M6 8q10 32 20 0' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='21' r='4' fill='%23ffb155'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/pretendard/pretendard.css">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#art" onclick="event.preventDefault();document.getElementById('art').focus()">본문으로 건너뛰기</a>
+<header id="top">
+  <nav id="tabs" aria-label="단원"></nav>
+  <div id="tools"><button type="button" id="sm" aria-label="글자 작게">가</button><output id="sz" aria-label="글자 크기">100%</output><button type="button" id="lg" aria-label="글자 크게">가</button><button type="button" id="wd" aria-pressed="false">크게 보기</button></div>
+</header>
+<main id="book">
+  <nav id="toc" aria-label="단원 차례"></nav>
+  <div id="page">
+    <article id="art" tabindex="-1"><noscript>이 책의 그림을 보려면 자바스크립트를 켜 주세요.</noscript></article>
+    <footer id="foot"><button type="button" id="prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><em>이전 쪽</em><span></span></button><div class="pn"><b id="no"></b><div class="track"><div id="bar"></div></div></div><button type="button" id="next"><em>다음 쪽</em><span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></footer>
+  </div>
+</main>
+<script src="vendor/katex/katex.min.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/scenes1.js"></script>
+<script src="js/scenes2.js"></script>
+<script src="js/scenes3.js"></script>
+<script src="js/scenes4.js"></script>
+<script src="js/scenes5.js"></script>
+<script src="js/quizscenes.js"></script>
+<script src="js/terms.js"></script>
+<script src="js/content.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
